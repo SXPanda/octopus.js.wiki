@@ -9,7 +9,7 @@ Custom classes are defined using the *Octopus.core.createClass* function. [Read 
 | Parameter | Data type | Description |
 | className | String | This is the name of the class that you are creating. You can then create an instance of a class with Octopus.*className*() |
 | classObject | Object | This is an object containing the properties and methods that construct your object. This is what will be returned when you create an instance of the class |
-| extends | Class | The class that this class extends. By extending this class, you inherit all of the properties and methods within the parent class |
+| extends | Class | The class that this class extends. By extending this class, you inherit all of the properties and methods within the parent class. If no class is defined, this will extend the core.BaseClass class. |
 | static | boolean | If true, an instance of this class will be made and registered to the helpers array. Helpers are global objects. |
 
 ####Example code
@@ -43,3 +43,22 @@ Octopus.core.createClass('PhysicsRect',{
 }, Octopus.PhysicsObject);
 ```
 
+###Pre-defined methods
+
+These methods are pre-defined in the core.BaseClass class, and form the fundamental framework of the Octopus game loop.
+
+**start()**
+
+This function is called immediately after an instance of a class is created. By default it has no parameters.
+
+**beforeUpdate(ctx)**
+
+beforeUpdate is called before a frame is rendered
+
+**update(ctx)**
+
+update is called when the frame is rendered
+
+**afterUpdate(ctx)**
+
+afterUpdate is called after the frame is rendered
