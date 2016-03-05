@@ -14,7 +14,7 @@ Custom classes are defined using the *Octopus.core.createClass* function. [Read 
 
 ####Example code
 
-'''
+```
 Octopus.core.createClass('PhysicsRect',{
 	fillColor : false,
 	strokeColor : false,
@@ -42,5 +42,5 @@ Octopus.core.createClass('PhysicsRect',{
 		ctx.closePath();
 	}
 }, Octopus.PhysicsObject);
-'''
+```
 
