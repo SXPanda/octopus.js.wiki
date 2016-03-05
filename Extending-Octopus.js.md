@@ -63,3 +63,31 @@ update is called when the frame is rendered
 **afterUpdate(ctx)**
 
 afterUpdate is called after the frame is rendered
+
+###Adding custom global Methods
+
+If you want to add a method to the core Octopus object you can use *Octopus.extendMethods*
+
+| Parameter | Data type | Description |
+| --- | --- | --- |
+| methodName | String | The name of the method. The method can be called using Octopus.methods.*methodName* |
+| method | function | The function to call |
+
+```
+Octopus.extendMethods('getPhysicsObjects', function() {
+	var cache,
+		frame = Time.frame;
+	if (cache = Cache.getValue('Physics_physicsObjects'))
+		return cache;
+	var objects = Octopus.objects,
+		physicsObjects = [];
+	
+	for (var o in objects)
+		if (objects[o].physicsEnabled)
+			physicsObjects.push(objects[o]);
+	
+	Cache.setValue('Physics_physicsObjects', physicsObjects);
+	//console.log('setCache ' + frame);
+	return physicsObjects;
+});
+```
