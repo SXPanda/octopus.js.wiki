@@ -1,18 +1,18 @@
 #Classes
 
-###Object
+###Object 
 
 Documentation to come
 
-###Circle
+###Circle *extends Object*
 
 Documentation to come
 
-###Rect
+###Rect *extends Object*
 
 Documentation to come
 
-###Sprite
+###Sprite *extends Object*
 
 Documentation to come
 
