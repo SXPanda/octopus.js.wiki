@@ -5,17 +5,17 @@
 Documentation to come
 
 ###Circle
-#####*extends Object*
+######*extends Object*
 
 Documentation to come
 
 ###Rect
-#####*extends Object*
+######*extends Object*
 
 Documentation to come
 
 ###Sprite
-#####*extends Object*
+######*extends Object*
 
 Documentation to come
 
