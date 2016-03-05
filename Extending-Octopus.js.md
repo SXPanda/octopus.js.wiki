@@ -1,0 +1,46 @@
+One of the key principles in mind during the development of Octopus.js is making sure that the framework can be easily edited, adapted and expanded. This document details how to define your own methods, classes and helpers.
+
+###Defining custom classes
+
+Custom classes are defined using the *Octopus.core.createClass* function. [Read more about the createClass function](#octopuscorecreateclass-parameters)
+
+####Octopus.core.createClass Parameters
+
+| Parameter | Data type | Description |
+| className | String | This is the name of the class that you are creating. You can then create an instance of a class with Octopus.*className*() |
+| classObject | Object | This is an object containing the properties and methods that construct your object. This is what will be returned when you create an instance of the class |
+| extends | Class | The class that this class extends. By extending this class, you inherit all of the properties and methods within the parent class |
+| static | boolean | If true, an instance of this class will be made and registered to the helpers array. Helpers are global objects. |
+
+####Example code
+
+'''
+Octopus.core.createClass('PhysicsRect',{
+	fillColor : false,
+	strokeColor : false,
+	width : 0,
+	height: 0,
+	start : function(x, y, w, h, fill, stroke, disableGravity) {
+		this.fillColor = fill;
+		this.strokeColor = stroke;	
+		this.position = {x : x, y : y};
+		this.width = w;
+		this.height = h;
+		
+		this.bounds = {x: x, y: y, w: w, h: h};
+		this.gravityEnabled = !disableGravity;
+		//this.render();
+	},
+	render : function(ctx) {
+			
+		ctx.beginPath();
+		ctx.rect(this.position.x, this.position.y, this.width, this.height);
+		ctx.strokeStyle = this.strokeColor;
+		ctx.fillStyle = this.fillColor;
+		ctx.stroke();
+		ctx.fill();
+		ctx.closePath();
+	}
+}, Octopus.PhysicsObject);
+'''
+
