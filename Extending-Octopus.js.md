@@ -7,6 +7,7 @@ Custom classes are defined using the *Octopus.core.createClass* function. [Read 
 ####Octopus.core.createClass Parameters
 
 | Parameter | Data type | Description |
+| --- | --- | --- |
 | className | String | This is the name of the class that you are creating. You can then create an instance of a class with Octopus.*className*() |
 | classObject | Object | This is an object containing the properties and methods that construct your object. This is what will be returned when you create an instance of the class |
 | extends | Class | The class that this class extends. By extending this class, you inherit all of the properties and methods within the parent class. If no class is defined, this will extend the core.BaseClass class. |
