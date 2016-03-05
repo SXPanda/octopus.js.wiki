@@ -29,7 +29,6 @@ Octopus.core.createClass('PhysicsRect',{
 		
 		this.bounds = {x: x, y: y, w: w, h: h};
 		this.gravityEnabled = !disableGravity;
-		//this.render();
 	},
 	render : function(ctx) {
 			
