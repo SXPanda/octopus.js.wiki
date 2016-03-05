@@ -4,15 +4,18 @@
 
 Documentation to come
 
-###Circle #####*extends Object*
+###Circle
+#####*extends Object*
 
 Documentation to come
 
-###Rect #####*extends Object*
+###Rect
+#####*extends Object*
 
 Documentation to come
 
-###Sprite #####*extends Object*
+###Sprite
+#####*extends Object*
 
 Documentation to come
 
