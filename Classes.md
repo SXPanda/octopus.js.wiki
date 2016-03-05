@@ -1,10 +1,28 @@
-#Static Classes
+#Classes
 
-Static classes can be accessed anywhere within the document using the format
+###Object
+
+Documentation to come
+
+###Circle
+
+Documentation to come
+
+###Rect
+
+Documentation to come
+
+###Sprite
+
+Documentation to come
+
+#Helpers
+
+Helpers can be accessed anywhere within the document using the format
 ```
 ClassName.method()
 ```
-There should only ever be one instance of a static class. Creating a second instance may cause unexpected results, so it is not recommended.
+There should only ever be one instance of a helper class. Creating a second instance may cause unexpected results, so it is not recommended.
 
 ###[Time](https://github.com/SXPanda/Octopus.js/wiki/Time)
 
